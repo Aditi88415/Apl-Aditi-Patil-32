@@ -1,25 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+import Helloworld from "./classcomp";
+import Hello from "./funcomp";
+import Profile from "./Profile";
+import Welcome from "./styles1";
+import Welcome1 from "./styles2";
+import Welcome2 from "./styles3";
+import MuiComp from "./Muicomp";
+import Themes from "./custthemes"
+function App()
+{
+  return(
+    <div>
+      <Helloworld />
+      <Hello />
+      <Profile />
+      <Welcome />
+      <Welcome1 />
+      <Welcome2 />
+      <MuiComp />
+      <Themes />
     </div>
   );
 }
-
 export default App;
